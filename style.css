@@ -1,0 +1,37 @@
+/*
+    File: style.css
+    Purpose: External CSS for prjDBF
+    Course: CSC235 - Project: prjDBF
+    Author: Bryce Beeskow (Beeskowb@csp.edu)
+    Date Created: 11/1/2025
+    Revisions:
+        11/6/2025 - Initial setup
+        11/7/2025 - 
+*/
+
+body {
+  font-family: 'Times New Roman', Times, serif;
+  margin: 20px;
+  background-color: #ffffff;
+}
+
+h1 {
+  color: #0158af;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgb(231, 148, 148);
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background: #7cbbfa;
+  color: rgb(151, 7, 7);
+}
